@@ -1,17 +1,13 @@
-### 🏠 Start Here
+### Start Here
 - **[[Home](https://claude.ai/chat/Home)](Home)**
 - [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)
 
----
-
-### 📚 [Learning Journey](https://claude.ai/chat/Learning-Journey)
+### [Learning Journey](https://claude.ai/chat/Learning-Journey)
 - [Learning Journey](Learning-Journey)
 - [[Timeline](https://claude.ai/chat/Timeline)](Timeline)
 - [[Design Decisions](https://claude.ai/chat/Design-Decisions)](Design-Decisions)
 
----
-
-### 📖 By Version
+### By Version
 
 **Foundation (v0.1-v0.3)**
 - [[v0.1 - Basic CLI](https://claude.ai/chat/v0.1.0-Basic-CLI)](v0.1.0-Basic-CLI)
@@ -37,9 +33,7 @@
 
 [[All Versions →](https://claude.ai/chat/By-Version)](By-Version)
 
----
-
-### 🧠 Concepts
+### Concepts
 
 **Error Handling**
 - [[? Operator](https://claude.ai/chat/Question-Mark-Operator)](Question-Mark-Operator)
@@ -73,9 +67,7 @@
 
 [[All Concepts →](https://claude.ai/chat/Concepts)](Concepts)
 
----
-
-### 🔧 Patterns
+### Patterns
 
 **Data Patterns**
 - [[Newtype](https://claude.ai/chat/Newtype-Pattern)](Newtype-Pattern)
@@ -96,9 +88,7 @@
 
 [[All Patterns →](https://claude.ai/chat/Patterns)](Patterns)
 
----
-
-### 🎨 Features
+### Features
 - [[Storage Evolution](https://claude.ai/chat/Storage-Evolution)](Storage-Evolution)
 - [[Task Metadata](https://claude.ai/chat/Task-Metadata-Journey)](Task-Metadata-Journey)
 - [[CLI Framework](https://claude.ai/chat/CLI-Framework-Migration)](CLI-Framework-Migration)
@@ -106,17 +96,14 @@
 
 [[All Features →](https://claude.ai/chat/Features)](Features)
 
----
-
-### 💭 Reflections
+### Reflections
 - [[What I Learned](https://claude.ai/chat/What-I-Learned)](What-I-Learned)
 - [[Mistakes Made](https://claude.ai/chat/Mistakes-Made)](Mistakes-Made)
 - [[Best Practices](https://claude.ai/chat/Best-Practices)](Best-Practices)
 - [[Learning Strategy](https://claude.ai/chat/Learning-Strategy)](Learning-Strategy)
 
----
 
-### 🔗 External
+### External
 - [[GitHub Repo](https://github.com/joaofelipegalvao/todo-cli)](https://github.com/joaofelipegalvao/todo-cli)
 - [[User Guide](https://github.com/joaofelipegalvao/todo-cli/blob/main/docs/GUIDE.md)](https://github.com/joaofelipegalvao/todo-cli/blob/main/docs/GUIDE.md)
 - [[CHANGELOG](https://github.com/joaofelipegalvao/todo-cli/blob/main/CHANGELOG.md)](https://github.com/joaofelipegalvao/todo-cli/blob/main/CHANGELOG.md)
